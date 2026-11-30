@@ -1,0 +1,21 @@
+# Development credentials, local databases and test evidence must never upload.
+.env*
+!.env.example
+.dev.vars*
+.wrangler/
+.sites-runtime/
+.agents/
+.codex/
+outputs/
+work/
+.ppt-orion/
+node_modules/
+.next/
+.vinext/
+dist/
+out/
+coverage/
+.git/
+*.tsbuildinfo
+*.log
+*.pem

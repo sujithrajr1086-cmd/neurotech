@@ -1,0 +1,163 @@
+/* Keep the account preview clear, usable and separate from real enrolment. */
+body .login-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: stretch;
+}
+
+body .login-story,
+body .login-panel {
+  min-width: 0;
+}
+
+body .login-panel {
+  padding: clamp(28px, 3.5vw, 48px);
+}
+
+body .login-intro {
+  margin-bottom: 24px;
+}
+
+body .login-availability {
+  margin: 0 0 28px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--background);
+}
+
+body .login-availability-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+body .login-availability-title svg {
+  flex-shrink: 0;
+  color: var(--cyan);
+}
+
+body .login-availability p {
+  font-size: 14px !important;
+  line-height: 1.65;
+  margin: 10px 0 18px;
+}
+
+body .login-enrolment {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 48px;
+  font-size: 14px;
+}
+
+body .login-enrolment svg {
+  flex-shrink: 0;
+}
+
+body .login-preview-title {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0 0 6px;
+  letter-spacing: -.02em;
+}
+
+body .login-preview-note {
+  margin: 0 0 24px;
+  font-size: 13px !important;
+  line-height: 1.6;
+}
+
+body .login-panel input {
+  font-size: 16px;
+}
+
+body .login-password-label {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+
+body .login-password-label a {
+  font-size: 12px;
+  padding: 8px 0;
+}
+
+body .login-consent {
+  font-size: 13px !important;
+  cursor: pointer;
+}
+
+body .login-consent input {
+  width: 18px;
+  min-height: 18px;
+}
+
+body .login-submit {
+  margin-top: 20px;
+  min-height: 48px;
+}
+
+body .login-notice a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 8px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+body .login-register {
+  margin-top: 24px;
+  padding-top: 16px;
+}
+
+body .login-register button,
+body .login-legal a,
+body .login-back {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+body .login-legal {
+  margin-top: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  body .login-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body .login-story {
+    gap: 28px;
+  }
+
+  body .login-quotation blockquote {
+    font-size: clamp(26px, 6vw, 36px);
+  }
+}
+
+@media (max-width: 480px) {
+  body .login-page {
+    padding: 16px;
+  }
+
+  body .login-panel,
+  body .login-story {
+    padding: 26px 20px;
+  }
+
+  body .login-panel h1 {
+    font-size: 29px;
+  }
+
+  body .login-availability {
+    padding: 16px;
+  }
+}

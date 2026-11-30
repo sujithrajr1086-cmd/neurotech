@@ -1,0 +1,80 @@
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/dm-sans-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/dm-sans-500.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/dm-sans-600.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/dm-sans-700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/manrope-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/manrope-500.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/manrope-600.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/manrope-700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/fonts/manrope-800.woff2) format('woff2');
+}
+
+:root{--font-body:'DM Sans',Arial,sans-serif;--font-heading:'Manrope',Arial,sans-serif}
+html body{font-family:var(--font-body);font-weight:400;-webkit-font-smoothing:antialiased}
+body :is(p,a,li,label,input,select,textarea,button,small,summary,figcaption){font-family:var(--font-body)}
+body :is(h1,h2,h3,h4,h5,h6),body .page-workspace :is(h1,h2,h3),body .learning-page .journey-container h1,body .login-quotation blockquote{font-family:var(--font-heading);font-weight:600;letter-spacing:-.035em}
+body .page-workspace .hero h1{font-family:var(--font-heading);font-weight:700;letter-spacing:-.045em}
+body .wordmark,body .wordmark span,body .wordmark small{font-family:var(--font-heading)}
+body :is(.eyebrow,.hero-label,.sidebar-label,.stage-meta,.journey-number,.topic-number,.directory-number){font-family:var(--font-body)}
+body .login-quotation blockquote{font-weight:500}
+body :is(.button,.site-sidebar nav a,.mobile-menu nav a){font-weight:600}
+
+/* More readable paragraph text throughout the site. */
+body main p{font-size:16px!important;font-weight:500;line-height:1.8}
+body .page-workspace .hero .hero-copy>p,body .page-workspace .page-intro>p{font-size:18px!important;font-weight:500;line-height:1.8}
+body .page-workspace .topic-list li,body .legal li{font-size:16px;font-weight:500;line-height:1.8}
+body main :is(.fine-print,.program-note,.login-availability,.login-password-hint,.login-notice,.login-register){font-size:13px!important;line-height:1.7}
+@media(max-width:640px){body .page-workspace .hero .hero-copy>p,body .page-workspace .page-intro>p{font-size:17px!important}}

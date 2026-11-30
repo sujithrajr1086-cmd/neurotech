@@ -1,0 +1,77 @@
+/* Warm ivory, navy type, and royal-blue accents across every route. */
+:root{--background:#f7f5ef;--navy:#172b4d;--surface:#fff;--text:#172b4d;--muted:#5b6b80;--border:#dce2e9;--cyan:#285fd4;--blue:#285fd4;--brand-gradient:#285fd4;color-scheme:light}
+body,body .page-workspace,body .page-workspace main,body .page-workspace .hero,body .page-workspace .page-intro,body .home-programs,body .learning-page,body .learning-journey,body .journey-container,body .learning-page .page-next,body .login-page{background:#f7f5ef;color:#172b4d}
+body :is(h1,h2,h3,h4,h5,h6),body .page-workspace :is(h1,h2,h3),body .learning-page .journey-heading h1,body .learning-page .stage-card h2{color:#172b4d}
+body p,body .page-workspace p,body .page-intro p,body .learning-page .stage-card p,body .journey-heading-summary>p{color:#5b6b80}
+body header,body .site-sidebar,body .mobile-menu{background:var(--chrome);border-color:#dce2e9;color:#172b4d}
+body .wordmark,body .menu-toggle,body .mobile-menu>button{color:#172b4d}
+body .wordmark>span>span,body .cyan,body .hero h1>span,body .page-intro>h1 .cyan{color:#285fd4;-webkit-text-fill-color:currentColor}
+body .wordmark small,body .header-descriptor,body .sidebar-label,body .sidebar-help p{color:#64748b;border-color:#dce2e9}
+body .site-sidebar nav a,body .mobile-menu nav a{color:#4d5f77}
+body .site-sidebar nav a>svg,body .mobile-menu nav a>svg{color:#71839b}
+body .site-sidebar nav a:hover,body .mobile-menu nav a:hover{background:#eef3fc;color:#285fd4}
+body .site-sidebar nav a[aria-current=page],body .mobile-menu nav a[aria-current=page]{background:#e9effb;border-color:#cedcf5;color:#234da4}
+body .site-sidebar nav a[aria-current=page]>svg{color:#285fd4}
+body .sidebar-help{border-color:#dce2e9}body .sidebar-help>span,body .mobile-menu .sidebar-help>span{color:#172b4d}
+body :is(.text-link,.big-phone,.sidebar-help>a,.mobile-menu .sidebar-help>a,.breadcrumb,.hero-secondary){color:#285fd4}
+body .nav-phone,body header .header-login{color:#234da4;background:var(--panel);border-color:#cbd8eb}body .nav-phone:hover,body header .header-login:hover{background:#edf2fb;color:#234da4}body .nav-phone svg{color:#285fd4}
+body .page-workspace .eyebrow,body .hero-label,body .eyebrow,body .journey-heading-title>.eyebrow{color:#416693}
+body .hero-label>span,body .journey-heading h1>span{background:#285fd4}
+body .journey-heading h1>span{background:none;color:#285fd4}
+body .button,body .hero-actions .button{background:#285fd4;color:#fff;border-color:#285fd4;box-shadow:0 5px 14px #285fd41a}
+body .button:hover,body .hero-actions .button:hover{background:#204cad;color:#fff;border-color:#204cad}
+body .button.secondary{background:var(--panel);color:#234da4;border-color:#cbd8eb}
+body .hero-meta,body .course-facts{color:#60718a;border-color:#dce2e9}body .hero-meta svg,body .course-facts svg{color:#285fd4}
+body .value-strip{background:#edf1f8;color:#516581;border-color:#dce2e9}body .value-strip svg{color:#285fd4}
+body .home-pathways{background:#f7f5ef;border-color:#dce2e9}
+body .home-pathways>a,body .home-pathways>a+a,body .page-workspace .program-card,body .page-intro .program-card:hover,body .detail-layout aside,body .page-intro .detail-layout aside,body .enquiry,body .learning-page .stage-card{background:var(--panel);border-color:#dce2e9;color:#172b4d;box-shadow:0 8px 25px #172b4d06}
+body .home-pathways>a:hover,body .page-workspace .program-card:hover{background:var(--panel);border-color:#9cb7e7}
+body .home-pathways span,body .directory-tag,body .directory-number,body .card-top span,body .page-workspace .program-card small{color:#617594}
+body .home-pathways h2,body .program-directory h3{color:#172b4d}
+body .pathway-icon,body .home-pathways>a>svg,body .program-directory svg,body .topic-number{color:#285fd4}
+body .program-directory>a,body .program-directory>a:last-child,body .page-intro .topic-list li{border-color:#dce2e9;color:#455b76}
+body .program-directory>a:hover{background:#eef2f9}
+body .card-top svg{background:#edf2fc;color:#285fd4}
+body .page-workspace .program-card .card-link,body .page-intro .program-card .card-link{color:#285fd4;border-color:#e2e7ee}
+body .filters button,body .page-intro .filters button{background:var(--panel);border-color:#d1dbea;color:#536985}
+body .filters .active,body .page-intro .filters button.active{background:#e6eefc;border-color:#adc3eb;color:#244faa}
+body .project-strip,body .page-intro .project-strip,body .mini-learning,body .page-intro .mini-learning{background:#edf2fb;border-color:#d2def0;color:#344f74}
+body .project-strip svg,body .college-side,body .benefit-list svg{color:#285fd4}
+body .mini-learning button,body .page-intro .mini-learning button{background:var(--panel);color:#4c6587;border-color:#cbd8eb}
+body .mini-learning button[aria-pressed=true],body .page-intro .mini-learning button[aria-pressed=true]{background:#dfeafb;color:#234da4;border-color:#9ab8ea}
+body .detail-layout aside hr,body .method-grid article,body .benefit-list article{border-color:#dce2e9}
+body .pathway,body .college-cta,body .page-workspace .contact-block{background:var(--section-panel);color:#172b4d;border-color:#dce2e9}
+body .form-tabs{border-color:#dce2e9}body .form-tabs button{color:#64748b}body .form-tabs button.active{color:#285fd4;border-color:#285fd4}
+body .form-grid label{color:#263d5d}body .form-grid label>span{color:#64748b}
+body .form-grid input,body .form-grid select,body .form-grid textarea{background:#e8edf2;color:#172b4d;border-color:#cbd5e1;color-scheme:light}
+body .form-grid input::placeholder,body .form-grid textarea::placeholder{color:#75849a}
+body .consent{color:#5b6b80}body .consent a{color:#285fd4}
+body .form-error{background:#fff0f1;border-color:#e7b6be;color:#9f2541}
+body .success,body .success a,body .success svg{color:#20775c}
+body .compact-footer{background:var(--chrome);border-color:#dce2e9}
+body .compact-footer small,body .compact-footer a{color:#60718a}
+body .stage-marker{background:#f7f5ef;border-color:#afc0d8}body .stage-marker i{background:#96acca}
+body .stage-reached .stage-marker{background:#e6eefc;border-color:#285fd4;box-shadow:0 0 10px #285fd420}body .stage-reached .stage-marker i{background:#285fd4}
+body .learning-scroll-timeline:before{background:#d4deed}body .learning-scroll-timeline:after{background:#5987dd}
+body .learning-page .stage-meta{color:#285fd4}body .learning-page .stage-meta svg{background:#eef3fd;border-color:#d8e2f3}body .learning-page .stage-meta span:last-child{color:#7991b2}
+body .learning-page .stage-card h3{color:#416ca8}body .stage-card:before{background:#b3c7e6}
+body .page-workspace .project-process-label{color:#344f74}body .project-process-label svg{color:#285fd4}
+body .page-workspace .project-steps article{background:rgba(227,233,239,.96);border-color:#d5deeb;box-shadow:0 8px 22px #172b4d05}
+body .project-step-icon{background:#edf2fc;border-color:#d8e2f3;color:#285fd4}
+body .project-step-badge{background:#edf2fc;border-color:#d4e0f5;color:#285fd4}body .project-step-outcome{border-color:#e1e7f0;color:#285fd4}
+body .project-process .flow-lines{stroke:#7e9fcd;opacity:.3;filter:none}body .project-process .flow-pulses{stroke:#285fd4;opacity:.3}
+body .flow-lines{stroke:#9bb1d0;opacity:.2}body .flow-pulses{stroke:#285fd4;opacity:.2}
+body .login-layout{border-color:#dce2e9;box-shadow:0 16px 50px #172b4d08}
+body .login-story{background:#c4d3e4}body .login-panel{background:#fff}
+body .login-quotation blockquote{color:#172b4d}body .login-quotation blockquote span,body .login-quotation>svg{color:#285fd4}
+body .login-quotation p,body .login-story-foot{color:#546d8e}body .login-story-foot{border-color:#cbd8eb}
+body .login-panel label{color:#263d5d}body .login-panel>.eyebrow{color:#416693}
+body .login-panel input{background:#e8edf2;border-color:#cbd5e1;color:#172b4d}
+body .login-panel input::placeholder,body .login-password button{color:#75849a}
+body .login-password-label a,body .login-register button,body .login-consent a,body .login-enquire,body .login-notice a{color:#285fd4}
+body .login-register{border-color:#e1e7f0}body .login-legal,body .login-back{color:#60718a}
+body .login-notice{background:#edf2fc;border-color:#285fd4}
+body .legal,body .legal a{color:#263d5d}
+body a:hover{color:#204cad}body :focus-visible{outline-color:#285fd4}body ::selection{background:#d4e3ff;color:#172b4d}
+body .beam-front,body .beam-c .beam-front{background:#4a80df}body .beam-back{background:#2855a9}body .beam-left{background:#1c3c7a}body .beam-right{background:#386cc4}body .beam-top{background:#a4c4fa}body .beam-bottom{background:#1c3c7a}
+
